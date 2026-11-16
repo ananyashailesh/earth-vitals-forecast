@@ -1,6 +1,6 @@
 {
  "id": "temperature",
- "fetchedAt": "2026-11-09T16:30:32.664Z",
+ "fetchedAt": "2026-11-16T15:57:31.095Z",
  "name": "Global surface temperature",
  "short": "Temperature",
  "unit": "°C",
@@ -8,16 +8,16 @@
  "description": "Annual (Jan–Dec) global land–ocean temperature anomaly relative to the 1951–1980 mean.",
  "source": "NASA GISS Surface Temperature Analysis (GISTEMP v4)",
  "sourceUrl": "https://data.giss.nasa.gov/gistemp/",
- "lastModified": "2026-10-22T18:37:35.000Z",
+ "lastModified": "2026-11-10T13:53:24.000Z",
  "latestMonthly": {
   "year": 2026,
-  "month": 9,
-  "value": 1.38
+  "month": 10,
+  "value": 1.55
  },
  "annual": [
   {
    "year": 1880,
-   "value": -0.17
+   "value": -0.18
   },
   {
    "year": 1881,
@@ -29,7 +29,7 @@
   },
   {
    "year": 1883,
-   "value": -0.18
+   "value": -0.17
   },
   {
    "year": 1884,
@@ -137,7 +137,7 @@
   },
   {
    "year": 1910,
-   "value": -0.44
+   "value": -0.43
   },
   {
    "year": 1911,
@@ -149,7 +149,7 @@
   },
   {
    "year": 1913,
-   "value": -0.34
+   "value": -0.35
   },
   {
    "year": 1914,
@@ -173,7 +173,7 @@
   },
   {
    "year": 1919,
-   "value": -0.27
+   "value": -0.28
   },
   {
    "year": 1920,
@@ -181,7 +181,7 @@
   },
   {
    "year": 1921,
-   "value": -0.18
+   "value": -0.19
   },
   {
    "year": 1922,
@@ -189,7 +189,7 @@
   },
   {
    "year": 1923,
-   "value": -0.26
+   "value": -0.27
   },
   {
    "year": 1924,
@@ -217,7 +217,7 @@
   },
   {
    "year": 1930,
-   "value": -0.15
+   "value": -0.16
   },
   {
    "year": 1931,
@@ -229,7 +229,7 @@
   },
   {
    "year": 1933,
-   "value": -0.28
+   "value": -0.29
   },
   {
    "year": 1934,
@@ -337,7 +337,7 @@
   },
   {
    "year": 1960,
-   "value": -0.02
+   "value": -0.03
   },
   {
    "year": 1961,
@@ -477,7 +477,7 @@
   },
   {
    "year": 1995,
-   "value": 0.45
+   "value": 0.44
   },
   {
    "year": 1996,
@@ -485,7 +485,7 @@
   },
   {
    "year": 1997,
-   "value": 0.47
+   "value": 0.46
   },
   {
    "year": 1998,
@@ -509,7 +509,7 @@
   },
   {
    "year": 2003,
-   "value": 0.62
+   "value": 0.61
   },
   {
    "year": 2004,
@@ -545,7 +545,7 @@
   },
   {
    "year": 2012,
-   "value": 0.65
+   "value": 0.64
   },
   {
    "year": 2013,
@@ -557,7 +557,7 @@
   },
   {
    "year": 2015,
-   "value": 0.89
+   "value": 0.9
   },
   {
    "year": 2016,
@@ -597,7 +597,7 @@
   },
   {
    "year": 2025,
-   "value": 1.18
+   "value": 1.19
   }
  ]
 }
