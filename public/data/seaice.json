@@ -1,6 +1,6 @@
 {
  "id": "seaice",
- "fetchedAt": "2026-11-30T19:25:13.169Z",
+ "fetchedAt": "2026-12-07T19:48:27.873Z",
  "name": "Arctic sea ice, September",
  "short": "Sea ice",
  "unit": "million km²",
@@ -8,7 +8,7 @@
  "description": "Mean Arctic sea ice extent in September, the month of the annual minimum.",
  "source": "NSIDC Sea Ice Index, version 4 (G02135)",
  "sourceUrl": "https://nsidc.org/data/g02135",
- "lastModified": "2026-11-02T14:40:56.000Z",
+ "lastModified": "2026-12-02T15:03:30.000Z",
  "annual": [
   {
    "year": 1979,
