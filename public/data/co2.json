@@ -1,6 +1,6 @@
 {
  "id": "co2",
- "fetchedAt": "2026-12-07T19:48:27.873Z",
+ "fetchedAt": "2026-12-21T15:38:39.627Z",
  "name": "Carbon dioxide",
  "short": "CO₂",
  "unit": "ppm",
@@ -8,11 +8,11 @@
  "description": "Annual mean atmospheric CO₂ mole fraction at Mauna Loa Observatory, Hawaiʻi.",
  "source": "NOAA Global Monitoring Laboratory, Mauna Loa",
  "sourceUrl": "https://gml.noaa.gov/ccgg/trends/",
- "lastModified": "2026-11-19T21:32:00.000Z",
+ "lastModified": "2026-12-16T21:39:32.000Z",
  "latestMonthly": {
   "year": 2026,
-  "month": 10,
-  "value": 426.69
+  "month": 11,
+  "value": 429.18
  },
  "annual": [
   {
@@ -97,7 +97,7 @@
   },
   {
    "year": 1979,
-   "value": 336.84
+   "value": 336.83
   },
   {
    "year": 1980,
