@@ -1,19 +1,19 @@
 {
  "id": "sealevel",
- "fetchedAt": "2026-12-21T15:38:39.627Z",
+ "fetchedAt": "2026-12-28T16:51:43.402Z",
  "name": "Global mean sea level",
  "short": "Sea level",
  "unit": "mm",
  "decimals": 1,
- "description": "Annual mean satellite-altimetry GMSL (seasonal signal and GIA removed), relative to the altimetry reference. Release 2026rel2.",
+ "description": "Annual mean satellite-altimetry GMSL (seasonal signal and GIA removed), relative to the altimetry reference. Release 2026rel3.",
  "source": "University of Colorado Sea Level Research Group (NASA-funded satellite altimetry)",
  "sourceUrl": "https://sealevel.colorado.edu/",
- "file": "https://sealevel.colorado.edu/files/2026_rel2/gmsl_2026rel2_seasons_rmvd.txt",
- "lastModified": "2026-08-21T19:57:38.000Z",
+ "file": "https://sealevel.colorado.edu/files/2026_rel3/gmsl_2026rel3_seasons_rmvd.txt",
+ "lastModified": "2026-12-21T19:57:30.000Z",
  "latestMonthly": {
   "year": 2026,
-  "month": 6,
-  "value": 98.849
+  "month": 12,
+  "value": 102.861
  },
  "annual": [
   {
@@ -54,99 +54,99 @@
   },
   {
    "year": 2002,
-   "value": 11.5
+   "value": 11.3
   },
   {
    "year": 2003,
-   "value": 14.1
+   "value": 14.4
   },
   {
    "year": 2004,
-   "value": 17
+   "value": 16.5
   },
   {
    "year": 2005,
-   "value": 22.1
+   "value": 21.1
   },
   {
    "year": 2006,
-   "value": 23.3
+   "value": 22.8
   },
   {
    "year": 2007,
-   "value": 23.3
+   "value": 24
   },
   {
    "year": 2008,
-   "value": 26.8
+   "value": 27
   },
   {
    "year": 2009,
-   "value": 30.8
+   "value": 31.1
   },
   {
    "year": 2010,
-   "value": 32.2
+   "value": 32.9
   },
   {
    "year": 2011,
-   "value": 31.4
+   "value": 32.2
   },
   {
    "year": 2012,
-   "value": 42
+   "value": 42.6
   },
   {
    "year": 2013,
-   "value": 44.4
+   "value": 45.4
   },
   {
    "year": 2014,
-   "value": 48.5
+   "value": 48.7
   },
   {
    "year": 2015,
-   "value": 58.2
+   "value": 58.4
   },
   {
    "year": 2016,
-   "value": 61
+   "value": 60.8
   },
   {
    "year": 2017,
-   "value": 61.7
+   "value": 61.3
   },
   {
    "year": 2018,
-   "value": 65
+   "value": 64.6
   },
   {
    "year": 2019,
-   "value": 72
+   "value": 71.6
   },
   {
    "year": 2020,
-   "value": 73.9
+   "value": 73.5
   },
   {
    "year": 2021,
-   "value": 78.7
+   "value": 78.3
   },
   {
    "year": 2022,
-   "value": 81.3
+   "value": 80.9
   },
   {
    "year": 2023,
-   "value": 88.1
+   "value": 87.7
   },
   {
    "year": 2024,
-   "value": 91.7
+   "value": 91.3
   },
   {
    "year": 2025,
-   "value": 91.7
+   "value": 91.3
   }
  ]
 }
